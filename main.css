@@ -1,0 +1,94 @@
+/* ==================================== 
+FitPath Fitness 
+Color Palette Main Color: #2E8B57 
+Accent Color: #FFA500 
+Background Color: #F4F4F4 
+Text Color: #333333 
+==================================== */ 
+/* ==================================== 
+Font Choices 
+Heading Font: 
+Poppins, Arial, sans-serif 
+Body Font: 
+Arial, Helvetica, sans-serif 
+==================================== */
+
+body{
+    background-color: #F4F4F4;
+    color:#333333; 
+    font-family:Arial, Helvetica, sans-serif; 
+    margin:0; 
+    padding:0;
+}
+
+header{ 
+    background-color:#2E8B57; 
+    color:white; 
+    text-align:center; 
+    padding:25px; 
+}
+
+nav{ 
+    background-color:#1f6d45; 
+    padding:12px; 
+}
+
+nav ul{ 
+    list-style:none; 
+    display:flex; 
+    justify-content:center; 
+    gap:25px; 
+    padding:0; 
+    margin:0; 
+}
+
+nav a{ 
+    color:white; 
+    text-decoration:none; 
+    font-weight:bold; 
+}
+
+main{ 
+    width:80%; 
+    margin:auto; 
+    padding:20px; 
+    
+}
+
+section{ 
+    background:white; 
+    margin:20px 0; 
+    padding:20px; 
+    border-radius:8px; 
+    
+}
+
+h1,h2{ 
+    color:#2E8B57; 
+    
+}
+
+button{ 
+    background:#FFA500; 
+    color:white; 
+    border:none; 
+    padding:10px 20px; 
+    cursor:pointer; 
+    border-radius:5px; 
+    
+}
+
+button:hover{ 
+    background:#e69500; 
+    
+}
+
+footer{ 
+    background:#2E8B57; 
+    color:white; 
+    text-align:center; 
+    padding:15px; 
+    margin-top:20px; 
+    
+}
+    
